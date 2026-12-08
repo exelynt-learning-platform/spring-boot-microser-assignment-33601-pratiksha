@@ -1,7 +1,7 @@
 
 # My Recipe Collection
 
-This repository contains three dishes that I can cook.
+A small collection of recipes demonstrating Git version control.
 
 ## Recipes
 
@@ -9,19 +9,25 @@ This repository contains three dishes that I can cook.
 2. Paneer Butter Masala
 3. Masala Dosa
 
-## About
+## Git Ignore
 
-This project demonstrates basic Git operations, including
-initializing a repository, tracking files, and making commits.
+The `.gitignore` file excludes:
+- `target/` - Build output
+- `.idea/` - IntelliJ IDEA settings
+- `.env` - Environment configuration files
 
-## Git Commit History
+## Git Restore Demonstration
 
-447e5a2 (HEAD -> introduction-to-version-control-git-week1-3054) add masala dosa
-04b56b1 add paneer butter masala
-d8e2974 add vegetale pulao
-9517727 (origin/main, origin/introduction-to-version-control-git-week1-3054, origin/HEAD) Initial commit
+I modified the vegetable-pulao.md file by adding a temporary line.
 
-## Git Configuration
+I used `git restore vegetable-pulao.md` to undo the uncommitted modification.
 
-user.name=Pratiksha Fate
-user.email=pratikshafate@gmail.com
+The temporary change was removed, and the original file content was restored.
+
+## Git Revert Demonstration
+
+I created a temporary file and committed it to demonstrate Git revert.
+
+I then used `git revert` to undo that commit.
+
+Git created a new commit that reverses the previous commit, preserving the repository history without deleting existing commits.

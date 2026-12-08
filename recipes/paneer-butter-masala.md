@@ -11,7 +11,8 @@
 
 ## Instructions
 1. Prepare tomato and onion gravy.
-2. Add spices and butter.
-3. Add paneer cubes.
-4. Add cream and simmer.
-5. Serve hot with naan or roti.
+2. Add spices. 
+3. Add butter.
+4. Add paneer cubes.
+5. Add cream and simmer.
+6. Serve hot with naan or roti.
