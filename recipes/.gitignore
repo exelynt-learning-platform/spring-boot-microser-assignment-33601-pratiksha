@@ -1,0 +1,10 @@
+
+# Ignore build output
+target/
+
+# Ignore IntelliJ IDEA settings
+.idea/
+
+# Ignore environment files
+.env
+**/.env
