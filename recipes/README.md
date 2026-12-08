@@ -1,5 +1,5 @@
 
-# My Recipe Collection
+# My Recipes and Desserts Collection
 
 A small collection of recipes demonstrating Git version control.
 
