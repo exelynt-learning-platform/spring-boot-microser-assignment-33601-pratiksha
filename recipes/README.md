@@ -1,5 +1,5 @@
 
-# My Recipe Collection
+# Homemade Food Collection
 
 A small collection of recipes demonstrating Git version control.
 
