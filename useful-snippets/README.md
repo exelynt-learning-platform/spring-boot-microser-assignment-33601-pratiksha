@@ -85,3 +85,10 @@ git status
 git add shell README.md
 git commit -m "Add useful shell command snippets"
 git push -u origin feature/shell-snippets-new
+
+
+## Git Snippets
+
+The `git/` directory contains commonly used Git commands for repository setup, commits, branching, remote operations, and merging.
+
+See [Git Commands](git/git-commands.md) for examples.
