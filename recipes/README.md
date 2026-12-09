@@ -1,33 +1,19 @@
+## Git Remote Repository
 
-# My Recipe Collection
+The local recipe project is connected to GitHub using SSH.
 
-A small collection of recipes demonstrating Git version control.
+Remote configuration:
 
-## Recipes
+```text
+origin  git@github.com:exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha.git (fetch)
+origin  git@github.com:exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha.git (push)
+```
 
-1. Vegetable Pulao
-2. Paneer Butter Masala
-3. Masala Dosa
+## Repository Cloning and Synchronization
 
-## Git Ignore
+1. Cloned the GitHub repository into a second folder named `recipes-second`.
+2. Added a new recipe: `paneer-butter-masala.txt`.
+3. Committed and pushed the recipe from the second folder.
+4. Pulled the latest changes into the original `recipes` folder.
 
-The `.gitignore` file excludes:
-- `target/` - Build output
-- `.idea/` - IntelliJ IDEA settings
-- `.env` - Environment configuration files
-
-## Git Restore Demonstration
-
-I modified the vegetable-pulao.md file by adding a temporary line.
-
-I used `git restore vegetable-pulao.md` to undo the uncommitted modification.
-
-The temporary change was removed, and the original file content was restored.
-
-## Git Revert Demonstration
-
-I created a temporary file and committed it to demonstrate Git revert.
-
-I then used `git revert` to undo that commit.
-
-Git created a new commit that reverses the previous commit, preserving the repository history without deleting existing commits.
+Feature branch: `github-remote-repositories-week1-3054`
