@@ -92,3 +92,18 @@ git push -u origin feature/shell-snippets-new
 The `git/` directory contains commonly used Git commands for repository setup, commits, branching, remote operations, and merging.
 
 See [Git Commands](git/git-commands.md) for examples.
+
+
+## Java Snippets
+
+The `java/` directory contains reusable Java string utility methods.
+
+- Check whether a string is empty.
+- Reverse a string.
+- Convert a string to uppercase.
+
+### Run
+
+```bash
+javac java/StringUtils.java
+java -cp java StringUtils
