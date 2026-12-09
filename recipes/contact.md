@@ -12,9 +12,11 @@ We would love to hear from you.
 
 ## Working Hours
 
-- Monday to Friday: 9 AM - 6 PM
-- Saturday: 10 AM - 2 PM
-- Sunday: Closed
+| Day | Working Hours |
+|---|---|
+| Monday - Friday | 9 AM - 6 PM |
+| Saturday | 10 AM - 2 PM |
+| Sunday | Closed |
 
 ## Feedback and Suggestions
 
