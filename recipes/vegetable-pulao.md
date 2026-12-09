@@ -14,5 +14,5 @@
 2. Heat oil and fry onions.
 3. Add vegetables. 
 4. Add spices.
-4. Add rice and water.
-5. Cook until the rice is ready.
+5. Add rice and water. 
+6. Cook until the rice is ready.
