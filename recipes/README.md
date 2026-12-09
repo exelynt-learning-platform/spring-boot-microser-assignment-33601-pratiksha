@@ -36,6 +36,14 @@ SSH authentication was configured to securely connect the local Git repository w
 
 ```bash
 git remote -v
+
+```
+
+```text
+
+origin  git@github.com:exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha.git (fetch)
+origin  git@github.com:exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha.git (push)
+
 ```
 
 The remote uses SSH for both fetch and push operations.
