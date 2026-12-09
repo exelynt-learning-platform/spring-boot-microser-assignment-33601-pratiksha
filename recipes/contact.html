@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Recipe Collection</title>
+</head>
+<body>
+<header>
+    <h1>Contact Us</h1>
+    <p>We would love to hear from you!</p>
+</header>
+
+<main>
+    <form id="contactForm" action="#" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <br><br>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="confirmation" role="status"></p>
+</main>
+
+<script>
+    const contactForm = document.getElementById("contactForm");
+
+    contactForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        if (!contactForm.checkValidity()) {
+            contactForm.reportValidity();
+            return;
+        }
+
+        const formData = new FormData(contactForm);
+        const name = formData.get("name");
+
+        document.getElementById("confirmation").textContent =
+            "Thank you, " + name + "! Your form was submitted successfully.";
+
+        contactForm.reset();
+    });
+</script>
+</body>
+</html>
