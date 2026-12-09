@@ -1,3 +1,72 @@
-This content combines the changes from Branch A and Branch B.
+# Git Merge Conflict Demonstration
 
-Merge conflict successfully resolved.
+## 1. Objective
+
+The purpose of this exercise was to understand how Git handles conflicting changes when two branches modify the same content.
+
+## 2. Branches Involved
+
+- Branch A: `feature/conflict-branch-a`
+- Branch B: `feature/conflict-branch-b`
+
+## 3. Changes Made in Branch A
+
+Branch A introduced the following content:
+
+```text
+This content was added from Branch A.
+```
+
+Commit: `6335263`
+
+## 4. Changes Made in Branch B
+
+Branch B introduced different content:
+
+```text
+This content was added from Branch B.
+```
+
+Commit: `79dc948`
+
+## 5. Merge Conflict
+
+Both branches introduced different content for the same logical file.
+
+When the changes were merged, Git identified conflicting content that required manual resolution.
+
+## 6. Conflict Resolution
+
+The conflicting changes were inspected and resolved manually.
+
+Both branch contributions were considered during resolution.
+
+The resolution was committed with the following commit:
+
+`01bb700 Resolve merge conflict between branch A and B`
+
+## 7. Git Commands Used
+
+```bash
+git branch
+git switch feature/conflict-branch-a
+git merge feature/conflict-branch-b
+git status
+git add conflict-demo.txt
+git commit -m "Resolve merge conflict between branch A and B"
+```
+
+## 8. Result
+
+The merge conflict was resolved and recorded in Git history.
+
+The resulting merge commit preserves the history of both branches.
+
+## 9. What I Learned
+
+- How Git identifies conflicting changes.
+- Why conflicts occur when branches modify the same content.
+- How to inspect changes from different branches.
+- How to resolve conflicting content manually.
+- How to commit a merge resolution.
+- How Git preserves branch history through merge commits.
