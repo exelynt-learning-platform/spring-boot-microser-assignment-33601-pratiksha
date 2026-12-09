@@ -55,10 +55,6 @@ SSH authentication was configured to securely connect the local Git repository w
 ```bash
 git remote -v
 
-```
-
-```text
-
 origin  git@github.com:exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha.git (fetch)
 origin  git@github.com:exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha.git (push)
 
@@ -112,6 +108,8 @@ git pull origin github-remote-repositories-week1-3054
 
 ### Pull result
 
-Paste the actual output of the above Git command here.
+From github.com:exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha
+ * branch            github-remote-repositories-week1-3054 -> FETCH_HEAD
+Already up to date.
 
 The new `paneer-butter-masala.md` recipe was verified in the original repository after pulling the changes.
