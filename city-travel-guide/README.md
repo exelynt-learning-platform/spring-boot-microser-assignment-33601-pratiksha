@@ -1,0 +1,75 @@
+
+# City Travel Guide
+
+## Project Overview
+
+City Travel Guide is a project designed to provide
+useful travel information and help users explore
+different destinations.
+
+## Features
+
+- City and destination information
+- Travel guide details
+- Organized project files
+- Easy access to project information
+
+## Project Structure
+
+```text
+city-travel-guide/
+│
+├── README.md
+├── .gitignore
+├── index.html
+├── css/
+├── js/
+└── images/
+```
+
+Update this structure to match the actual files.
+
+## Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+
+## Installation
+
+1. Clone the repository.
+2. Open the project folder.
+3. Open index.html in a browser.
+
+## Usage
+
+Open the application in a browser and explore
+the available travel guide information.
+
+## Git Workflow
+
+This project demonstrates:
+
+- Git initialization
+- Branch creation
+- Commits and pushes
+- Pull requests
+- Merge conflict resolution
+- GitHub deployment
+- Version tagging and releases
+
+## Deployment
+
+The project will be published using GitHub Pages
+if the project structure supports static hosting.
+
+## Version
+
+Current planned release: v1.0.0
+
+## Author
+
+Pratiksha
+
