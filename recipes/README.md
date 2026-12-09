@@ -73,6 +73,8 @@ Contact page screenshot attached to the Pull Request.
 
 Pull Request: #2
 
-Status: Merged
+Status: Merged using the repository's available merge option.
 
-The repository currently does not provide the required Squash and merge option to my account. The merge method could not be independently confirmed.
+Squash merge was not available because the repository settings
+did not permit it. Repository administrator permission is required
+to enable squash merging.
