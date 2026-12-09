@@ -13,7 +13,7 @@
 </header>
 
 <main>
-    <form>
+    <form id="contactForm" action="#" method="post">
         <label for="name">Name:</label>
         <input type="text" id="name" name="name" required>
 
@@ -31,6 +31,30 @@
 
         <button type="submit">Submit</button>
     </form>
+
+    <p id="confirmation" role="status"></p>
 </main>
+
+<script>
+    const contactForm = document.getElementById("contactForm");
+
+    contactForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        if (!contactForm.checkValidity()) {
+            contactForm.reportValidity();
+            return;
+        }
+
+        const formData = new FormData(contactForm);
+
+        const name = formData.get("name");
+
+        document.getElementById("confirmation").textContent =
+            "Thank you, " + name + "! Your form was submitted successfully.";
+
+        contactForm.reset();
+    });
+</script>
 </body>
 </html>
