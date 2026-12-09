@@ -1,109 +1,128 @@
-# Useful Snippets
 
-A collection of practical and reusable shell commands, Git commands, and Java code snippets for everyday development tasks.
+# Useful Code Snippets
 
-## Overview
+A collection of reusable Java and shell script examples for common programming and file management tasks.
 
-This repository serves as a quick reference for commonly used commands and reusable code examples.
-
-## Repository Structure
+## Project Structure
 
 ```text
 useful-snippets/
-├── shell/
-│   ├── file-operations.sh
-│   └── system-info.sh
-├── git/
-│   └── git-commands.md
+│
 ├── java/
 │   └── StringUtils.java
+│
+├── shell/
+│   └── file-operations.sh
+│
 └── README.md
 ```
 
-## Categories
+## 1. Java String Utilities
 
-### Shell Scripts
-Useful commands for file management, directory operations, and system information.
+**File:** `java/StringUtils.java`
 
-### Git Commands
-Common Git commands for repository management, branching, commits, and collaboration.
+This utility class provides reusable methods for common string operations.
 
-### Java Snippets
-Reusable Java examples covering common programming operations.
+### Features
 
-## Getting Started
-
-1. Clone this repository.
-2. Navigate to the category you need.
-3. Open the relevant snippet file.
-4. Copy and adapt the examples for your project.
-
-## Requirements
-
-- Windows CMD, PowerShell, or a Unix-like shell for shell examples.
-- Git installed for Git commands.
-- JDK installed for Java examples.
-
-## Contributing
-
-Contributions are welcome!
-
-1. Create a feature branch.
-2. Add or improve a snippet.
-3. Commit your changes with a descriptive message.
-4. Open a Pull Request for review.
-
-## Version
-
-Current development version: 1.0.0
-
-## License
-
-This project is available for educational and personal reference purposes.
-
-## Shell Snippets
-
-The `shell/` directory contains useful Bash scripts.
-
-- `file-operations.sh`: Common file and directory operations.
-- `system-info.sh`: Commands to display system information.
-
-### Usage
-
-Run the scripts using Bash:
-
-```bash
-bash shell/file-operations.sh
-bash shell/system-info.sh
-
-### Step 6: Commit and push
-
-Run:
-
-```cmd
-git status
-git add shell README.md
-git commit -m "Add useful shell command snippets"
-git push -u origin feature/shell-snippets-new
-
-
-## Git Snippets
-
-The `git/` directory contains commonly used Git commands for repository setup, commits, branching, remote operations, and merging.
-
-See [Git Commands](git/git-commands.md) for examples.
-
-
-## Java Snippets
-
-The `java/` directory contains reusable Java string utility methods.
-
-- Check whether a string is empty.
+- Check whether a string is empty or null.
 - Reverse a string.
 - Convert a string to uppercase.
 
-### Run
+### Usage
+
+Compile the Java file:
 
 ```bash
 javac java/StringUtils.java
+```
+
+Run the Java program:
+
+```bash
 java -cp java StringUtils
+```
+
+### Expected Output
+
+```text
+Is empty: false
+Reversed string: olleh
+Uppercase string: HELLO
+```
+
+## 2. Shell File Operations
+
+**File:** `shell/file-operations.sh`
+
+This script demonstrates basic file operations using Bash.
+
+### Features
+
+- Create a sample text file if it does not exist.
+- Copy the sample file to create a backup.
+- Rename the sample file.
+- Check whether files exist before performing operations.
+- Avoid duplicate operations when the script is executed multiple times.
+- Handle command failures using `set -euo pipefail`.
+
+### Usage
+
+Make the script executable:
+
+```bash
+chmod +x shell/file-operations.sh
+```
+
+Execute the script:
+
+```bash
+./shell/file-operations.sh
+```
+
+Alternatively:
+
+```bash
+bash shell/file-operations.sh
+```
+
+### Expected Files
+
+After successful execution, the project directory contains:
+
+```text
+backup.txt
+renamed.txt
+```
+
+The original `sample.txt` is renamed to `renamed.txt`.
+
+### Repeated Execution
+
+The script can be executed multiple times.
+
+- It does not overwrite an existing backup.
+- It does not attempt to rename an already-renamed file.
+- It checks file availability before performing operations.
+
+## Requirements
+
+- Java Development Kit (JDK).
+- Bash shell.
+- Git (for version control).
+
+## Learning Objectives
+
+This project demonstrates:
+
+- Creating reusable Java utility methods.
+- Working with strings in Java.
+- Compiling and executing Java programs.
+- Performing file operations using shell scripts.
+- Using conditional statements in Bash.
+- Handling errors and preventing repeated operations.
+- Organizing reusable code into separate directories.
+
+## Author
+
+Pratiksha
