@@ -96,20 +96,3 @@ github-remote-repositories-week1-3054 -> github-remote-repositories-week1-3054
 ```
 
 
-## Pull Changes into Original Repository
-
-After adding and pushing the new recipe from the second cloned repository (`recipes-second`), the latest changes were pulled into the original repository (`recipes`).
-
-### Pull command
-
-```bash
-git pull origin github-remote-repositories-week1-3054
-```
-
-### Pull result
-
-From github.com:exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha
- * branch            github-remote-repositories-week1-3054 -> FETCH_HEAD
-Already up to date.
-
-The new `paneer-butter-masala.md` recipe was verified in the original repository after pulling the changes.
