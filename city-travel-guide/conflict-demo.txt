@@ -2,75 +2,71 @@
 
 ## 1. Objective
 
-This file documents a Git merge conflict created by modifying the same file in two different branches.
+The purpose of this exercise was to understand how Git handles conflicting changes when two branches modify the same content.
 
 ## 2. Branches Involved
 
-- Branch 1: feature/conflict-branch-a
-- Branch 2: feature/conflict-branch-b
+- Branch A: `feature/conflict-branch-a`
+- Branch B: `feature/conflict-branch-b`
 
-## 3. Content from Branch A
+## 3. Changes Made in Branch A
 
-Branch A added the following content:
-
-```text
-City Travel Guide - Pune
-Branch A Contribution:
-Pune is known for its historical monuments,
-cultural heritage, and beautiful attractions.
-```
-
-## 4. Content from Branch B
-
-Branch B added the following content:
+Branch A introduced the following content:
 
 ```text
-City Travel Guide - Pune
-Branch B Contribution:
-Pune offers visitors historical places,
-local food, and memorable travel experiences.
+This content was added from Branch A.
 ```
 
-## 5. Example of Merge Conflict
+Commit: `6335263`
 
-When both branches modify the same section, Git identifies conflicting changes:
+## 4. Changes Made in Branch B
+
+Branch B introduced different content:
 
 ```text
-<<<<<<< HEAD
-Pune is known for its historical monuments,
-cultural heritage, and beautiful attractions.
-=======
-Pune offers visitors historical places,
-local food, and memorable travel experiences.
->>>>>>> feature/conflict-branch-b
+This content was added from Branch B.
 ```
+
+Commit: `79dc948`
+
+## 5. Merge Conflict
+
+Both branches introduced different content for the same logical file.
+
+When the changes were merged, Git identified conflicting content that required manual resolution.
 
 ## 6. Conflict Resolution
 
-I manually resolved the conflict by combining the contributions from both branches.
+The conflicting changes were inspected and resolved manually.
 
-Final merged content:
+Both branch contributions were considered during resolution.
 
-```text
-City Travel Guide - Pune
+The resolution was committed with the following commit:
 
-Pune is known for its historical monuments,
-cultural heritage, and beautiful attractions.
+`01bb700 Resolve merge conflict between branch A and B`
 
-Pune also offers visitors historical places,
-local food, and memorable travel experiences.
+## 7. Git Commands Used
+
+```bash
+git branch
+git switch feature/conflict-branch-a
+git merge feature/conflict-branch-b
+git status
+git add conflict-demo.txt
+git commit -m "Resolve merge conflict between branch A and B"
 ```
 
-## 7. Result
+## 8. Result
 
-Both branch contributions were preserved in the final content.
+The merge conflict was resolved and recorded in Git history.
 
-The conflict was resolved manually, and the merged changes were committed to Git.
+The resulting merge commit preserves the history of both branches.
 
-## 8. What I Learned
+## 9. What I Learned
 
-- How Git identifies merge conflicts.
+- How Git identifies conflicting changes.
 - Why conflicts occur when branches modify the same content.
-- How to inspect conflicting changes.
-- How to preserve changes from both branches.
-- How to resolve conflicts and commit the final merged result.
+- How to inspect changes from different branches.
+- How to resolve conflicting content manually.
+- How to commit a merge resolution.
+- How Git preserves branch history through merge commits.
