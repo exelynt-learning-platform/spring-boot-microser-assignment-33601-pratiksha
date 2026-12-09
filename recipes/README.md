@@ -1,3 +1,21 @@
+# Recipe Collection
+
+## Project Overview
+
+This project is a collection of simple and easy-to-follow recipes organized in Markdown files.
+
+Each recipe includes:
+- Recipe name
+- Ingredients required
+- Step-by-step cooking instructions
+
+## Available Recipes
+
+- Vegetable Pulao
+- Paneer Butter Masala
+
+The project also demonstrates Git and GitHub workflows, including branching, SSH authentication, remote repository configuration, cloning, pushing, and pulling changes between two local folders.
+
 ## SSH Key Setup
 
 SSH authentication was configured to securely connect the local Git repository with GitHub.
@@ -80,3 +98,20 @@ GitHub confirmed the successful push:
 ea37357..77a103f
 github-remote-repositories-week1-3054 -> github-remote-repositories-week1-3054
 ```
+
+
+## Pull Changes into Original Repository
+
+After adding and pushing the new recipe from the second cloned repository (`recipes-second`), the latest changes were pulled into the original repository (`recipes`).
+
+### Pull command
+
+```bash
+git pull origin github-remote-repositories-week1-3054
+```
+
+### Pull result
+
+Paste the actual output of the above Git command here.
+
+The new `paneer-butter-masala.md` recipe was verified in the original repository after pulling the changes.

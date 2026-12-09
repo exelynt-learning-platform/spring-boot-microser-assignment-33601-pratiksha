@@ -8,3 +8,6 @@ target/
 # Ignore environment files
 .env
 **/.env
+
+# IntelliJ IDEA
+*.iml
