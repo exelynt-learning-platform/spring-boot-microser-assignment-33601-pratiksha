@@ -1,1 +1,3 @@
-This content was added from Branch A. 
+This content combines the changes from Branch A and Branch B.
+
+Merge conflict successfully resolved.
