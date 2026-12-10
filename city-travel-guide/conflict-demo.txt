@@ -1,3 +1,6 @@
-This content combines the changes from Branch A and Branch B.
+This content was added from Branch A.
+This content was added from Branch B.
 
-Merge conflict successfully resolved.
+Merge conflict resolved successfully.
+
+Both branch contributions have been preserved in the resolved version.
