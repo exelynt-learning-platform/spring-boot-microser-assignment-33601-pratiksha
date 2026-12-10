@@ -2,170 +2,97 @@
 
 ## 1. Project Overview
 
-City Travel Guide is a Markdown-based documentation project providing useful travel information about popular destinations in Pune, Maharashtra.
+City Travel Guide is a simple project designed to provide useful travel information and guidance for exploring different cities.
 
-The project contains individual travel guides for five popular attractions, with organized destination information and GitHub-based project documentation.
+The project demonstrates practical Git and GitHub collaboration workflows, including branching, merging, pull requests, merge conflict resolution, and version releases.
 
-## 2. Features
+## 2. Project Objectives
 
-- Organized travel information about Pune.
-- Individual Markdown files for each destination.
-- Easy-to-maintain project structure.
-- Git branch management and collaboration practice.
-- Demonstration of Git merge conflict resolution.
-- Version control and release documentation.
+- Understand Git version control.
+- Create and manage feature branches.
+- Collaborate using GitHub pull requests.
+- Demonstrate and resolve merge conflicts.
+- Maintain project documentation.
+- Prepare and publish a versioned release.
 
-## 3. Destinations Covered
+## 3. Technologies Used
 
-| Destination | File |
-|---|---|
-| Aga Khan Palace | `places/aga-khan-palace.md` |
-| Dagdusheth Temple | `places/dagdusheth-temple.md` |
-| Pataleshwar Cave | `places/pataleshwar-cave.md` |
-| Shaniwar Wada | `places/shaniwar-wada.md` |
-| Sinhagad Fort | `places/sinhagad-fort.md` |
+- Git
+- GitHub
+- Markdown
+- Text editor / IDE
 
 ## 4. Project Structure
 
 ```text
-city-travel-guide/
+City-Travel-Guide/
 │
-├── .gitignore
 ├── README.md
-├── conflict-demo.txt
-├── city-travel-guide.iml
-│
-├── places/
-│   ├── aga-khan-palace.md
-│   ├── dagdusheth-temple.md
-│   ├── pataleshwar-cave.md
-│   ├── shaniwar-wada.md
-│   └── sinhagad-fort.md
-│
+└── conflict-demo.txt
 ```
 
-## 5. Technologies Used
+## 5. Setup Instructions
 
-- Markdown
-- Git
-- GitHub
-- IntelliJ IDEA
+### Prerequisites
 
-## 6. Prerequisites
-
-- Git installed on the computer.
-- IntelliJ IDEA or a text editor (optional).
-- GitHub account for repository access.
-
-## 7. Installation and Setup
+- Git installed on your computer.
+- A GitHub account.
+- A code editor such as VS Code or IntelliJ IDEA.
 
 ### Clone the Repository
 
 ```bash
-git clone git@github.com:exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha.git
+git clone https://github.com/exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha.git
 ```
 
-### Open the Project
+### Navigate to the Project
 
-1. Open IntelliJ IDEA or your preferred editor.
-2. Select Open.
-3. Choose the `city-travel-guide` project folder.
-4. Open the `README.md` file.
-5. Browse the `places` directory to explore the travel guides.
+```bash
+cd City-Travel-Guide
+```
 
-## 8. Using the Travel Guides
+### Check Git Status
 
-Open the individual Markdown files inside the `places` directory.
+```bash
+git status
+```
 
-Each file contains travel information about a destination in Pune.
+## 6. Git Workflow
 
-The available guides cover:
+The following Git workflow was practiced:
 
-- Aga Khan Palace
-- Dagdusheth Temple
-- Pataleshwar Cave
-- Shaniwar Wada
-- Sinhagad Fort
+1. Created a GitHub repository.
+2. Created feature branches for individual tasks.
+3. Added and modified project files.
+4. Committed changes with meaningful commit messages.
+5. Pushed feature branches to GitHub.
+6. Created pull requests.
+7. Reviewed and merged pull requests.
+8. Demonstrated and resolved a merge conflict.
 
-## 9. Git Workflow
+## 7. Merge Conflict Demonstration
 
-The project demonstrates the following Git and GitHub operations:
+A merge conflict was intentionally introduced by modifying the same file in two different branches.
 
-- Creating and managing Git branches.
-- Working with feature branches.
-- Tracking changes using Git commits.
-- Pushing changes to GitHub.
-- Creating and merging Pull Requests.
-- Identifying and resolving merge conflicts.
-- Maintaining project documentation.
-- Preparing a versioned release.
+The conflicting changes were reviewed and combined into one final version.
 
-## 10. Merge Conflict Resolution
+The resolved file was committed and pushed to the repository.
 
-A merge conflict was demonstrated using two branches:
+## 8. Lessons Learned
 
-- `feature/conflict-branch-a`
-- `feature/conflict-branch-b`
+Through this project, I learned:
 
-Both branches introduced different content. The conflicting changes were inspected and resolved by combining the contributions.
+- How to initialize and manage Git repositories.
+- How to create and switch branches.
+- How to commit and push changes.
+- How to create and merge pull requests.
+- How merge conflicts occur.
+- How to manually resolve merge conflicts.
+- Why maintaining clear project documentation is important.
+- How to prepare a versioned GitHub release.
 
-The original resolution commit is `01bb700`.
+## 9. Version Information
 
-Refer to `conflict-demo.txt` for the documented branch contributions and final merged content.
+**Current Version:** v1.0.0
 
-## 11. What I Learned
-
-Through this project, I gained practical experience with:
-
-1. Creating and managing Git repositories.
-2. Creating and switching between feature branches.
-3. Writing project documentation using Markdown.
-4. Tracking changes using meaningful commit messages.
-5. Pushing local changes to GitHub.
-6. Creating and merging Pull Requests.
-7. Understanding why Git merge conflicts occur.
-8. Inspecting conflicting changes from different branches.
-9. Resolving conflicts while preserving contributions from both branches.
-10. Organizing project files and documentation.
-11. Capturing screenshots to document project progress.
-12. Preparing a project for versioned releases.
-
-## 12. Screenshots
-
-Screenshots documenting the project and Git workflow are available in the `screenshots` directory.
-
-### Project Structure
-
-![Project Structure](screenshots/project-structure.png)
-
-### Destination Guides
-
-![Destination Guides](screenshots/destination-guides.png)
-
-### Git Branches
-
-![Git Branches](screenshots/git-branches.png)
-
-### Merge Conflict Resolution
-
-![Merge Conflict Resolution](screenshots/merge-conflict.png)
-
-## 13. Deployment
-
-This project is maintained as a Markdown-based travel documentation repository on GitHub.
-
-The Markdown documentation can be viewed directly through the GitHub repository.
-
-## 14. Release
-
-Release version: `v1.0.0`
-
-The project uses Git tags and GitHub Releases for version management.
-
-Release page:
-
-https://github.com/exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha/releases
-
-## 15. Author
-
-Pratiksha
+This release represents the completed City Travel Guide Git and GitHub workflow assignment.

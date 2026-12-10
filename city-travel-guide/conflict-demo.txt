@@ -1,34 +1,6 @@
-# Git Merge Conflict Demonstration
-
-## Branch A Contribution
-
 This content was added from Branch A.
-
-Original commit: `6335263`
-
-## Branch B Contribution
-
 This content was added from Branch B.
 
-Original commit: `79dc948`
+Merge conflict resolved successfully.
 
-## Final Merged Content
-
-This content combines the changes from Branch A and Branch B.
-
-Both contributions are preserved:
-
-- This content was added from Branch A.
-- This content was added from Branch B.
-
-## Conflict Resolution
-
-The changes from both branches were inspected and manually combined.
-
-Original merge resolution commit: `01bb700`
-
-Commit message: Resolve merge conflict between branch A and B.
-
-## Result
-
-Merge conflict successfully resolved. Both branch contributions are represented in the final documentation.
+Both branch contributions have been preserved in the resolved version.
