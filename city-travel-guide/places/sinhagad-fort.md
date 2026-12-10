@@ -1,4 +1,3 @@
-
 # Sinhagad Fort – Pune
 
 ## Overview
@@ -10,9 +9,9 @@ The fort offers beautiful views of the surrounding Sahyadri mountain ranges.
 ## Location
 
 - **City:** Pune
+- **Area:** Sinhagad, approximately 30 km from Pune city.
 - **State:** Maharashtra
 - **Country:** India
-- **Location:** Sinhagad, approximately 30 km from Pune city.
 
 ## Things to Explore
 
@@ -40,6 +39,4 @@ Sinhagad Fort is ideal for history enthusiasts, trekking lovers, photography ent
 
 ## Official Information
 
-Maharashtra Tourism:
-
-https://maharashtratourism.gov.in/
+[Maharashtra Tourism](https://maharashtratourism.gov.in/)
