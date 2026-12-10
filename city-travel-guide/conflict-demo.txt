@@ -4,33 +4,31 @@
 
 This content was added from Branch A.
 
-Original commit: 6335263
+Original commit: `6335263`
 
 ## Branch B Contribution
 
 This content was added from Branch B.
 
-Original commit: 79dc948
+Original commit: `79dc948`
 
 ## Final Merged Content
 
 This content combines the changes from Branch A and Branch B.
 
-Both branch contributions are preserved below:
+Both contributions are preserved:
 
 - This content was added from Branch A.
 - This content was added from Branch B.
 
 ## Conflict Resolution
 
-The merge conflict was resolved manually by combining the contributions from both branches.
+The changes from both branches were inspected and manually combined.
 
-Resolution commit: 01bb700
+Original merge resolution commit: `01bb700`
 
-Commit message: Resolve merge conflict between branch A and B
+Commit message: Resolve merge conflict between branch A and B.
 
 ## Result
 
-Merge conflict successfully resolved.
-
-Both branch contributions are documented, and the merge history is preserved in Git.
+Merge conflict successfully resolved. Both branch contributions are represented in the final documentation.

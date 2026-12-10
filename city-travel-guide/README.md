@@ -2,18 +2,18 @@
 
 ## 1. Project Overview
 
-City Travel Guide is a Java-based project that provides organized travel information about popular destinations in Pune, Maharashtra.
+City Travel Guide is a Markdown-based documentation project providing useful travel information about popular destinations in Pune, Maharashtra.
 
-The project contains individual Markdown travel guides for five popular attractions.
+The project contains individual travel guides for five popular attractions, with organized destination information and GitHub-based project documentation.
 
 ## 2. Features
 
 - Organized travel information about Pune.
 - Individual Markdown files for each destination.
-- Java application entry point.
 - Easy-to-maintain project structure.
 - Git branch management and collaboration practice.
 - Demonstration of Git merge conflict resolution.
+- Version control and release documentation.
 
 ## 3. Destinations Covered
 
@@ -35,9 +35,6 @@ city-travel-guide/
 ├── conflict-demo.txt
 ├── city-travel-guide.iml
 │
-├── src/
-│   └── Main.java
-│
 ├── places/
 │   ├── aga-khan-palace.md
 │   ├── dagdusheth-temple.md
@@ -45,77 +42,50 @@ city-travel-guide/
 │   ├── shaniwar-wada.md
 │   └── sinhagad-fort.md
 │
-└── screenshots/
-    ├── project-structure.png
-    ├── main-java.png
-    ├── application-output.png
-    ├── destination-guides.png
-    ├── git-branches.png
-    └── merge-conflict.png
 ```
 
 ## 5. Technologies Used
 
-- Java 25
 - Markdown
-- IntelliJ IDEA
 - Git
 - GitHub
+- IntelliJ IDEA
 
 ## 6. Prerequisites
 
-- Java Development Kit (JDK) 25 or compatible newer version.
-- IntelliJ IDEA or another Java IDE.
 - Git installed on the computer.
+- IntelliJ IDEA or a text editor (optional).
+- GitHub account for repository access.
 
 ## 7. Installation and Setup
 
-Prerequisites
-
-1. Java JDK 25 or compatible version
-
-2. IntelliJ IDEA or another Java IDE
-
-3. Git installed
-
-4. GitHub SSH authentication configured
-
-Clone the Repository
-
-git clone git@github.com:exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha.git
-
-Open the Project
-
-1. Open IntelliJ IDEA.
-
-2. Select Open.
-
-3. Choose the city-travel-guide project folder.
-
-4. Configure JDK 25 as the project SDK.
-
-5. Open src/Main.java.
-
-6. Run the Java application.
-
-## 8. Running the Application
-
-The application can be executed from the project directory using:
+### Clone the Repository
 
 ```bash
-javac -d out src/Main.java
-java -cp out Main
+git clone git@github.com:exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha.git
 ```
 
-The application prints a welcome message followed by numbers from 1 to 5.
+### Open the Project
 
-### Git Branches
+1. Open IntelliJ IDEA or your preferred editor.
+2. Select Open.
+3. Choose the `city-travel-guide` project folder.
+4. Open the `README.md` file.
+5. Browse the `places` directory to explore the travel guides.
 
-![Git Branches](screenshots/git-branches.png)
+## 8. Using the Travel Guides
 
-### Merge Conflict Resolution
+Open the individual Markdown files inside the `places` directory.
 
-![Merge Conflict Resolution](screenshots/merge-conflict.png)
+Each file contains travel information about a destination in Pune.
+
+The available guides cover:
+
+- Aga Khan Palace
+- Dagdusheth Temple
+- Pataleshwar Cave
+- Shaniwar Wada
+- Sinhagad Fort
 
 ## 9. Git Workflow
 
@@ -132,13 +102,16 @@ The project demonstrates the following Git and GitHub operations:
 
 ## 10. Merge Conflict Resolution
 
-A merge conflict was demonstrated by modifying the same file in two different branches.
+A merge conflict was demonstrated using two branches:
 
-The conflicting changes were inspected and manually resolved by combining the contributions from both branches.
+- `feature/conflict-branch-a`
+- `feature/conflict-branch-b`
 
-The final resolved file was committed to Git.
+Both branches introduced different content. The conflicting changes were inspected and resolved by combining the contributions.
 
-Refer to `conflict-demo.txt` for the conflict demonstration record.
+The original resolution commit is `01bb700`.
+
+Refer to `conflict-demo.txt` for the documented branch contributions and final merged content.
 
 ## 11. What I Learned
 
@@ -157,25 +130,42 @@ Through this project, I gained practical experience with:
 11. Capturing screenshots to document project progress.
 12. Preparing a project for versioned releases.
 
-## 12. Deployment
+## 12. Screenshots
 
-This project is maintained as a Java application with Markdown documentation.
+Screenshots documenting the project and Git workflow are available in the `screenshots` directory.
 
-The Java application requires a compatible JDK to run. GitHub Pages is not used to execute the Java application.
+### Project Structure
 
-## 13. Version
+![Project Structure](screenshots/project-structure.png)
 
-Planned release: `v1.0.0`
+### Destination Guides
+
+![Destination Guides](screenshots/destination-guides.png)
+
+### Git Branches
+
+![Git Branches](screenshots/git-branches.png)
+
+### Merge Conflict Resolution
+
+![Merge Conflict Resolution](screenshots/merge-conflict.png)
+
+## 13. Deployment
+
+This project is maintained as a Markdown-based travel documentation repository on GitHub.
+
+The Markdown documentation can be viewed directly through the GitHub repository.
 
 ## 14. Release
 
-Current release: `v1.0.0`
+Release version: `v1.0.0`
 
-This project is released using Git tags and GitHub Releases.
+The project uses Git tags and GitHub Releases for version management.
 
-See the GitHub Releases page for the published release and version details.
+Release page:
+
+https://github.com/exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha/releases
 
 ## 15. Author
 
 Pratiksha
-
