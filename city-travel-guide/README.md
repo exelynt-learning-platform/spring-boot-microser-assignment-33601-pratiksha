@@ -2,56 +2,72 @@
 
 ## 1. Project Overview
 
-City Travel Guide is a simple project designed to provide useful travel information and guidance for exploring different cities.
+City Travel Guide is a documentation project that provides information about interesting places to visit, including their locations, descriptions, and travel details.
 
-The project demonstrates practical Git and GitHub collaboration workflows, including branching, merging, pull requests, merge conflict resolution, and version releases.
+This project also demonstrates Git and GitHub version control concepts, including branching, merging, pull requests, and merge conflict resolution.
 
 ## 2. Project Objectives
 
-- Understand Git version control.
-- Create and manage feature branches.
-- Collaborate using GitHub pull requests.
-- Demonstrate and resolve merge conflicts.
-- Maintain project documentation.
-- Prepare and publish a versioned release.
+- Document interesting travel destinations.
+- Organize destination information into separate Markdown files.
+- Practice Git branching and merging.
+- Demonstrate merge conflict resolution.
+- Maintain clear project documentation.
 
 ## 3. Technologies Used
 
 - Git
 - GitHub
 - Markdown
-- Text editor / IDE
+- Visual Studio Code
 
 ## 4. Project Structure
 
 ```text
-City-Travel-Guide/
+city-travel-guide/
 │
 ├── README.md
-└── conflict-demo.txt
+├── conflict-demo.txt
+│
+└── places/
+    ├── place-file-1.md
+    ├── place-file-2.md
+    ├── place-file-3.md
+    ├── place-file-4.md
+    └── place-file-5.md
 ```
+
+Note: The five place filenames above are illustrative. The actual filenames are maintained in the places directory.
 
 ## 5. Setup Instructions
 
 ### Prerequisites
 
-- Git installed on your computer.
-- A GitHub account.
-- A code editor such as VS Code or IntelliJ IDEA.
+- Git installed.
+- GitHub account.
+- Code editor such as VS Code.
 
 ### Clone the Repository
+
+Clone the parent assignment repository:
 
 ```bash
 git clone https://github.com/exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha.git
 ```
 
-### Navigate to the Project
+Navigate to the project directory:
 
 ```bash
-cd City-Travel-Guide
+cd spring-boot-microser-assignment-33601-pratiksha/city-travel-guide
 ```
 
-### Check Git Status
+Check the project files:
+
+```bash
+dir
+```
+
+Check Git status:
 
 ```bash
 git status
@@ -59,40 +75,42 @@ git status
 
 ## 6. Git Workflow
 
-The following Git workflow was practiced:
+The following Git operations were practiced:
 
-1. Created a GitHub repository.
-2. Created feature branches for individual tasks.
-3. Added and modified project files.
-4. Committed changes with meaningful commit messages.
-5. Pushed feature branches to GitHub.
-6. Created pull requests.
-7. Reviewed and merged pull requests.
-8. Demonstrated and resolved a merge conflict.
+1. Repository setup.
+2. Branch creation and management.
+3. Adding and committing files.
+4. Pushing feature branches.
+5. Creating pull requests.
+6. Reviewing and merging pull requests.
+7. Demonstrating and resolving merge conflicts.
 
 ## 7. Merge Conflict Demonstration
 
-A merge conflict was intentionally introduced by modifying the same file in two different branches.
+A merge conflict was demonstrated by modifying the same file in separate branches.
 
-The conflicting changes were reviewed and combined into one final version.
+The conflicting changes were reviewed and resolved by preserving the contributions from both branches.
 
-The resolved file was committed and pushed to the repository.
+The final resolved content was committed to the repository.
 
 ## 8. Lessons Learned
 
-Through this project, I learned:
+- Understanding Git repositories and version control.
+- Creating and managing branches.
+- Committing and pushing changes.
+- Working with GitHub pull requests.
+- Identifying and resolving merge conflicts.
+- Organizing project files.
+- Writing clear Markdown documentation.
 
-- How to initialize and manage Git repositories.
-- How to create and switch branches.
-- How to commit and push changes.
-- How to create and merge pull requests.
-- How merge conflicts occur.
-- How to manually resolve merge conflicts.
-- Why maintaining clear project documentation is important.
-- How to prepare a versioned GitHub release.
+## 9. Deployment Information
 
-## 9. Version Information
+This project is maintained as a GitHub repository.
 
-**Current Version:** v1.0.0
+No live deployment URL is provided in this documentation.
 
-This release represents the completed City Travel Guide Git and GitHub workflow assignment.
+## 10. Version Information
+
+**Version:** v1.0.0
+
+This version represents the completed City Travel Guide project and its Git/GitHub workflow exercises.
