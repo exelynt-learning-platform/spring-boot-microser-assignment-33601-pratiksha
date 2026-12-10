@@ -70,19 +70,33 @@ city-travel-guide/
 
 ## 7. Installation and Setup
 
-1. Clone the GitHub repository:
+Prerequisites
 
-   ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
-   ```
+1. Java JDK 25 or compatible version
 
-2. Open the `city-travel-guide` folder in IntelliJ IDEA.
+2. IntelliJ IDEA or another Java IDE
 
-3. Configure JDK 25 as the project SDK.
+3. Git installed
 
-4. Open `src/Main.java`.
+4. GitHub SSH authentication configured
 
-5. Run the Java application.
+Clone the Repository
+
+git clone git@github.com:exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha.git
+
+Open the Project
+
+1. Open IntelliJ IDEA.
+
+2. Select Open.
+
+3. Choose the city-travel-guide project folder.
+
+4. Configure JDK 25 as the project SDK.
+
+5. Open src/Main.java.
+
+6. Run the Java application.
 
 ## 8. Running the Application
 
@@ -153,6 +167,14 @@ The Java application requires a compatible JDK to run. GitHub Pages is not used 
 
 Planned release: `v1.0.0`
 
-## 14. Author
+## 14. Release
+
+Current release: `v1.0.0`
+
+This project is released using Git tags and GitHub Releases.
+
+See the GitHub Releases page for the published release and version details.
+
+## 15. Author
 
 Pratiksha
