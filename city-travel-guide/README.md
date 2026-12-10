@@ -1,117 +1,189 @@
-# City Travel Guide
+# Pune City Travel Guide
+
+A Markdown-based travel guide to explore the history, culture, architecture and popular tourist attractions of Pune, Maharashtra, India.
 
 ## 1. Project Overview
 
-City Travel Guide is a travel documentation project that provides information about interesting destinations, historical places, tourist attractions, and travel tips.
+The Pune City Travel Guide is a collaborative Git and GitHub project that provides information about five popular tourist destinations in Pune.
 
-The project organizes information about five places in separate Markdown files.
+The project demonstrates how developers can collaborate using Git feature branches, commits, pull requests, merge conflict resolution and GitHub Pages deployment.
 
-## 2. Project Objectives
+## 2. Places to Visit
 
-- Document interesting tourist destinations.
-- Provide information about places and their locations.
-- Organize destination details using Markdown.
-- Practice Git and GitHub version control.
-- Demonstrate branching, merging, and conflict resolution.
-- Publish project documentation online.
+| No. | Tourist Attraction | Description |
+|---|---|---|
+| 1 | Shaniwar Wada | Historic fortification associated with the Peshwa rulers. |
+| 2 | Aga Khan Palace | Historic landmark connected with India's freedom movement. |
+| 3 | Sinhagad Fort | Famous hill fort offering beautiful views and historical significance. |
+| 4 | Dagadusheth Halwai Ganpati Temple | One of Pune's most famous Ganpati temples. |
+| 5 | Pataleshwar Cave Temple | Ancient rock-cut cave temple dedicated to Lord Shiva. |
 
-## 3. Technologies Used
+Detailed information about each destination is available in the `places/` directory.
 
-- Git
-- GitHub
-- Markdown
-- Visual Studio Code
+## 3. Project Features
 
-## 4. Project Structure
+- Information about five popular tourist attractions.
+- Individual Markdown pages for each destination.
+- Central homepage with links to destination pages.
+- Organized project structure.
+- Git feature branch workflow.
+- Pull request-based collaboration.
+- Demonstration and resolution of a merge conflict.
+- GitHub Pages deployment using GitHub Actions.
+
+## 4. Technologies Used
+
+- Markdown – Documentation and travel guide content.
+- Git – Version control.
+- GitHub – Repository hosting and collaboration.
+- GitHub Actions – Automated deployment workflow.
+- GitHub Pages – Static website hosting.
+
+## 5. Project Structure
 
 ```text
 city-travel-guide/
 │
+├── .github/
+│   └── workflows/
+│       └── pages.yml
+│
+├── places/
+│   ├── shaniwar-wada.md
+│   ├── aga-khan-palace.md
+│   ├── sinhagad-fort.md
+│   ├── dagdusheth-temple.md
+│   └── pataleshwar-cave.md
+│
+├── .gitignore
 ├── README.md
 ├── index.md
-├── conflict-demo.txt
-│
-└── places/
-    ├── aga-khan-palace.md
-    ├── dagdusheth-temple.md
-    ├── pataleshwar-cave.md
-    ├── shaniwar-wada.md
-    └── sinhagad-fort.md
+└── conflict-demo.txt
 ```
 
-## 5. Setup Instructions
+## 6. Installation and Setup
 
 ### Prerequisites
 
-- Git installed on the computer.
+- Git installed on your computer.
 - GitHub account.
-- Visual Studio Code or another text editor.
+- Command Prompt or Git Bash.
+- Web browser.
 
-### Clone the Repository
+### Step 1: Clone the repository
 
 ```bash
-git clone https://github.com/exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha.git
+git clone git@github.com:exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha.git
 ```
 
-### Navigate to the Project
+### Step 2: Navigate to the project directory
 
 ```bash
 cd spring-boot-microser-assignment-33601-pratiksha/city-travel-guide
 ```
 
-### Check Project Files
+### Step 3: Open the project
 
-```bash
-dir
-```
+Open `index.md` in a Markdown editor or browse the published GitHub Pages website.
 
-### Check Git Status
+No additional dependencies or package installation are required.
 
-```bash
-git status
-```
+## 7. Git Branching and Pull Request Workflow
 
-## 6. Git and GitHub Workflow
+This project follows a team-style Git workflow.
 
-The project demonstrates the following version control activities:
+Each tourist destination was added using a separate feature branch.
 
-1. Repository setup.
-2. Branch creation.
-3. Adding and modifying files.
-4. Committing changes.
-5. Pushing feature branches.
-6. Creating pull requests.
-7. Reviewing and merging pull requests.
-8. Demonstrating merge conflicts.
-9. Resolving conflicts and preserving changes from both branches.
+The development process included:
 
-## 7. Merge Conflict Resolution
+1. Creating a feature branch for each destination.
+2. Adding the corresponding Markdown file.
+3. Committing changes with meaningful commit messages.
+4. Pushing feature branches to GitHub.
+5. Creating pull requests.
+6. Reviewing and merging pull requests.
+7. Creating a separate deployment feature branch.
 
-A merge conflict was demonstrated by modifying the same file in two different branches.
+All project changes were managed through feature branches and pull requests.
 
-The conflicting changes were reviewed and resolved by combining the contributions from both branches.
+## 8. Merge Conflict Demonstration
 
-The resolved changes were committed and pushed to the repository.
+A merge conflict was deliberately created using two feature branches:
 
-## 8. Lessons Learned
+- Branch A added its own content.
+- Branch B added conflicting content to the same file.
+- Git identified the conflicting changes during merging.
+- The conflict was manually resolved.
+- The final changes were committed and merged through a pull request.
 
-- Understanding Git repositories.
-- Creating and managing branches.
-- Committing and pushing changes.
-- Working with GitHub pull requests.
-- Understanding merge conflicts.
-- Resolving conflicts manually.
-- Maintaining project documentation.
-- Publishing a project using GitHub Pages.
+The resolved demonstration is available in:
 
-## 9. Live Deployment
+`conflict-demo.txt`
 
-The project is published using GitHub Pages.
+The final file contains the combined changes from both branches.
 
-**Live Website:** Add the verified deployment URL after successful deployment.
+## 9. GitHub Pages Deployment
 
-## 10. Version Information
+The project uses GitHub Actions to automate deployment.
 
-The project release is maintained through Git tags and GitHub Releases.
+Workflow location:
 
-**Version:** v1.0.0
+`.github/workflows/pages.yml`
+
+The deployment process:
+
+1. Checks out the repository.
+2. Configures GitHub Pages.
+3. Builds the Markdown website using Jekyll.
+4. Uploads the generated website artifact.
+5. Deploys the artifact to GitHub Pages.
+
+The workflow is configured to deploy the `city-travel-guide/` directory when changes are pushed to the `main` branch.
+
+### Live Website
+
+**Deployment URL:** Add the verified GitHub Pages URL after successful deployment.
+
+## 10. Screenshots
+
+Screenshots are included to demonstrate the project and its GitHub collaboration workflow.
+
+The following screenshots should be saved in the `screenshots/` directory:
+
+1. `homepage.png` – Published City Travel Guide homepage.
+2. `places.png` – Tourist destination Markdown pages.
+3. `pull-requests.png` – Merged feature pull requests.
+4. `merge-conflict.png` – Merge conflict resolution.
+5. `github-actions.png` – Successful GitHub Pages deployment.
+6. `release.png` – Published v1.0.0 release.
+
+## 11. What I Learned
+
+Through this project, I gained practical experience in:
+
+- Creating and managing Git repositories.
+- Working with multiple feature branches.
+- Following a pull request-based development process.
+- Writing meaningful Git commit messages.
+- Understanding merge conflicts and resolving them manually.
+- Maintaining project documentation using Markdown.
+- Creating and maintaining a `.gitignore` file.
+- Automating deployment using GitHub Actions.
+- Publishing static websites using GitHub Pages.
+- Managing project versions using Git tags and GitHub Releases.
+
+This assignment helped me understand how collaborative development works in a real-world team environment.
+
+## 12. Version and Release
+
+Project version: **v1.0.0**
+
+Release title: City Travel Guide v1.0.0
+
+The initial release includes five tourist destinations, project documentation, Git collaboration workflow and automated GitHub Pages deployment.
+
+## 13. Author
+
+Created by: Pratiksha
+
+Project: Pune City Travel Guide
