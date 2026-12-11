@@ -4,7 +4,7 @@ name: Deploy City Travel Guide
 on:
   push:
     branches:
-      - main
+      - git-github-for-developers-week1-3054
     paths:
       - 'city-travel-guide/**'
       - '.github/workflows/pages.yml'
@@ -50,6 +50,6 @@ jobs:
     needs: build
 
     steps:
-      - name: Deploy to GitHub Pages
+      - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4
