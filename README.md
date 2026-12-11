@@ -1,300 +1,110 @@
-# \# Pune City Travel Guide
+# Pune City Travel Guide
 
-# 
+A collaborative Markdown-based travel guide featuring five popular tourist destinations in Pune, Maharashtra, India.
 
-# A collaborative Markdown-based travel guide featuring five popular tourist destinations in Pune, Maharashtra, India.
+## 1. Project Overview
 
-# 
+The Pune City Travel Guide provides information about historical monuments, cultural landmarks, and tourist attractions in Pune.
 
-# \## 1. Project Overview
+This project demonstrates Git and GitHub collaboration through feature branches, pull requests, merge conflict resolution, documentation, and automated deployment using GitHub Actions.
 
-# 
+## 2. Project Structure
 
-# The Pune City Travel Guide provides information about historical monuments, cultural landmarks and tourist attractions.
+```text
+city-travel-guide-repo/
+│
+├── .github/
+│   └── workflows/
+│       └── pages.yml
+│
+├── city-travel-guide/
+│   ├── README.md
+│   ├── index.md
+│   └── destinations/
+│
+├── conflict-demo.txt
+└── README.md
+```
 
-# 
+## 3. Places to Visit
 
-# This project demonstrates Git and GitHub collaboration through feature branches, pull requests, merge conflict resolution, documentation and automated deployment.
+The guide covers five popular tourist destinations in Pune.
 
-# 
+| Destination | Description |
+|---|---|
+| Shaniwar Wada | Historic Maratha fortification |
+| Aga Khan Palace | Historical monument associated with India's freedom movement |
+| Other destinations | Refer to the individual destination pages |
 
-# \## 2. Places to Visit
+## 4. Project Features
 
-# 
+- Documentation of Pune tourist destinations.
+- Individual Markdown pages for destinations.
+- Navigation between destination pages.
+- Collaborative development using Git branches.
+- Pull request creation and merging.
+- Merge conflict demonstration and resolution.
+- Automated deployment configuration using GitHub Actions.
 
-# | Destination | Description |
+## 5. Technologies Used
 
-# |---|---|
+- Git
+- GitHub
+- Markdown
+- GitHub Actions
+- GitHub Pages
 
-# | Shaniwar Wada | Historic Maratha fortification |
+## 6. Getting Started
 
-# | Aga Khan Palace | Historical monument associated with India's freedom movement |
+### Clone the Repository
 
-# | Sinhagad Fort | Historic hill fort |
+```bash
+git clone https://github.com/exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha.git
+```
 
-# | Dagdusheth Halwai Ganpati Temple | Famous religious landmark |
+### Navigate to the Project
 
-# | Pataleshwar Cave Temple | Ancient rock-cut cave temple |
+```bash
+cd spring-boot-microser-assignment-33601-pratiksha/city-travel-guide
+```
 
-# 
+### View the Guide
 
-# \## 3. Technologies Used
+Open `index.md` in a Markdown-compatible editor or view the published GitHub Pages website when deployment is available.
 
-# 
+## 7. Git and GitHub Activities
 
-# \- Git
+The following activities were completed as part of the assignment:
 
-# \- GitHub
+- Created and managed feature branches.
+- Committed project changes.
+- Pushed changes to GitHub.
+- Created pull requests.
+- Reviewed and merged pull requests.
+- Practised merge conflict resolution.
+- Prepared project documentation.
+- Configured GitHub Actions for GitHub Pages deployment.
 
-# \- Markdown
+## 8. Deployment
 
-# \- GitHub Actions
+The project is configured to use GitHub Actions for GitHub Pages deployment.
 
-# \- GitHub Pages
+**Deployment status:** Pending successful workflow execution and administrator access verification.
 
-# \- Visual Studio Code
+**Live Website:** Pending deployment verification.
 
-# 
+## 9. Learning Outcomes
 
-# \## 4. Project Structure
+Through this project, I gained practical experience in:
 
-# 
-
-# ```text
-
-# city-travel-guide-repo/
-
-# ├── .gitignore
-
-# ├── README.md
-
-# ├── conflict-demo.txt
-
-# ├── .github/
-
-# │   └── workflows/
-
-# │       └── pages.yml
-
-# └── city-travel-guide/
-
-# &#x20;   ├── index.md
-
-# &#x20;   ├── README.md
-
-# &#x20;   ├── .gitignore
-
-# &#x20;   ├── conflict-demo.txt
-
-# &#x20;   ├── places/
-
-# &#x20;   │   ├── shaniwar-wada.md
-
-# &#x20;   │   ├── aga-khan-palace.md
-
-# &#x20;   │   ├── sinhagad-fort.md
-
-# &#x20;   │   ├── dagdusheth-temple.md
-
-# &#x20;   │   └── pataleshwar-cave.md
-
-# &#x20;   └── screenshots/
-
-# &#x20;       ├── homepage.png
-
-# &#x20;       └── places.png
-
-# ```
-
-# 
-
-# \## 5. Setup Instructions
-
-# 
-
-# \### Prerequisites
-
-# 
-
-# \- Git installed.
-
-# \- GitHub account.
-
-# \- Visual Studio Code or another text editor.
-
-# \- Web browser.
-
-# 
-
-# \### Clone the repository
-
-# 
-
-# ```bash
-
-# git clone https://github.com/exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha.git
-
-# ```
-
-# 
-
-# \### Navigate to the project
-
-# 
-
-# ```bash
-
-# cd spring-boot-microser-assignment-33601-pratiksha/city-travel-guide
-
-# ```
-
-# 
-
-# \### Explore the project
-
-# 
-
-# Open `index.md` to view the homepage.
-
-# 
-
-# Open the `places` folder to explore the individual destination descriptions.
-
-# 
-
-# No database or application server is required.
-
-# 
-
-# \## 6. Git and GitHub Collaboration
-
-# 
-
-# The project follows a feature-branch-based workflow.
-
-# 
-
-# 1\. Start from the designated base branch.
-
-# 2\. Create a separate feature branch for each destination.
-
-# 3\. Add the destination Markdown file.
-
-# 4\. Commit and push changes.
-
-# 5\. Create a pull request.
-
-# 6\. Review and merge the pull request.
-
-# 7\. Repeat for all five destinations.
-
-# 
-
-# \## 7. Merge Conflict Demonstration
-
-# 
-
-# A deliberate merge conflict was created using two feature branches.
-
-# 
-
-# \- Branch A contributed historical destination information.
-
-# \- Branch B contributed cultural destination information.
-
-# \- Both branches modified the same file.
-
-# \- Git identified the conflicting changes.
-
-# \- The conflict was manually resolved by combining both contributions.
-
-# 
-
-# The resolved content is maintained in `conflict-demo.txt`.
-
-# 
-
-# \## 8. Screenshots
-
-# 
-
-# \### Homepage
-
-# 
-
-# !\[Pune Travel Guide Homepage](city-travel-guide/screenshots/homepage.png)
-
-# 
-
-# \### Tourist Destinations
-
-# 
-
-# !\[Pune Travel Guide Destinations](city-travel-guide/screenshots/places.png)
-
-# 
-
-# \## 9. Deployment
-
-# 
-
-# The project uses GitHub Actions and GitHub Pages.
-
-# 
-
-# The deployment workflow is:
-
-# 
-
-# `.github/workflows/pages.yml`
-
-# 
-
-# It automatically builds and publishes the travel guide when changes are merged into the configured base branch.
-
-# 
-
-# \*\*Live Website:\*\* Add the verified GitHub Pages URL after successful deployment.
-
-# 
-
-# \## 10. What I Learned
-
-# 
-
-# \- Creating and managing Git branches.
-
-# \- Working with remote repositories.
-
-# \- Using feature branches for independent development.
-
-# \- Creating and merging GitHub pull requests.
-
-# \- Resolving merge conflicts manually.
-
-# \- Maintaining project documentation.
-
-# \- Creating and maintaining `.gitignore`.
-
-# \- Automating deployment with GitHub Actions.
-
-# \- Publishing a website using GitHub Pages.
-
-# \- Creating Git tags and GitHub Releases.
-
-# 
-
-# \## 11. Release Information
-
-# 
-
-# Version: `v1.0.0`
-
-# 
-
-# Release: Pune City Travel Guide – Initial Release
-
-# 
-
-# This release represents the first completed version of the travel guide.
-
+- Understanding Git version control.
+- Working with feature branches.
+- Managing pull requests and code reviews.
+- Resolving merge conflicts.
+- Writing Markdown documentation.
+- Configuring GitHub Actions workflows.
+- Understanding GitHub Pages deployment.
+
+## 10. Conclusion
+
+The Pune City Travel Guide demonstrates practical Git and GitHub collaboration skills through documentation, branching, pull requests, conflict resolution, and deployment configuration.

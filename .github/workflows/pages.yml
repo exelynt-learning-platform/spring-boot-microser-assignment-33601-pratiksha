@@ -4,7 +4,7 @@ name: Deploy City Travel Guide
 on:
   push:
     branches:
-      - git-github-for-developers-week1-3054
+      - feature/city-travel-guide-week-final
     paths:
       - 'city-travel-guide/**'
       - '.github/workflows/pages.yml'
