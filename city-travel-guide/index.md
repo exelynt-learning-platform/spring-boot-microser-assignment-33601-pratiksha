@@ -1,57 +1,57 @@
 ---
-
 layout: default
-
 title: Pune City Travel Guide
-
 ---
 
+# Welcome to Pune City Travel Guide
 
+Discover Pune, Maharashtra, through its historical
+landmarks, beautiful gardens, religious destinations,
+and scenic attractions.
 
-# Pune City Travel Guide
+## About Pune
 
+Pune is a popular city in Maharashtra known for its
+rich history, cultural heritage, educational institutions,
+and beautiful surroundings.
 
+## Explore Tourist Attractions
 
-Welcome to the Pune City Travel Guide!
+### 1. Shaniwar Wada
 
+Discover the history of the Maratha Empire.
 
+[Explore Shaniwar Wada](places/shaniwar-wada.html)
 
-Explore the historical landmarks, religious places, forts, and popular attractions of Pune.
+### 2. Aga Khan Palace
 
+Learn about an important landmark in India's freedom movement.
 
+[Explore Aga Khan Palace](places/aga-khan-palace.html)
 
-## Explore Pune
+### 3. Sinhagad Fort
 
+Experience history and scenic mountain views.
 
+[Explore Sinhagad Fort](places/sinhagad-fort.html)
 
-Discover some of Pune's most popular destinations:
+### 4. Dagdusheth Halwai Ganpati Temple
 
+Explore one of Pune's famous religious landmarks.
 
+[Explore Dagdusheth Temple](places/dagdusheth-temple.html)
 
-- [Shaniwar Wada](places/shaniwar-wada.md)
+### 5. Saras Baug
 
-- [Aga Khan Palace](places/aga-khan-palace.md)
+Enjoy a peaceful garden and recreational destination.
 
-- [Dagdusheth Temple](places/dagdusheth-temple.md)
+[Explore Saras Baug](places/saras-baug.html)
 
-- [Pataleshwar Cave](places/pataleshwar-cave.md)
+## Project Information
 
-- [Sinhagad Fort](places/sinhagad-fort.md)
+This travel guide is developed using Markdown,
+Git, GitHub, and GitHub Pages.
 
-
-
-## About This Guide
-
-
-
-This travel guide provides information about Pune's popular tourist destinations, historical significance, attractions, and visitor experiences.
-
-
-
-## Start Exploring
-
-
-
-Choose a destination above to learn more about Pune!
-
-
+The project demonstrates feature branches,
+pull requests, collaboration, merge conflict
+resolution, and deployment.
