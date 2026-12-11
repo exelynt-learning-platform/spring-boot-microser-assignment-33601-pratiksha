@@ -3,7 +3,7 @@
 Thumbs.db
 desktop.ini
 
-# Editor settings
+# IDE files
 .vscode/
 .idea/
 
@@ -12,5 +12,16 @@ desktop.ini
 *.log
 *.bak
 
-# Generated site output
+# Ruby dependencies
+.bundle/
+vendor/
+
+# Jekyll generated files
 _site/
+.sass-cache/
+.jekyll-cache/
+
+# Environment files
+.env
+.env.*
+!.env.example
