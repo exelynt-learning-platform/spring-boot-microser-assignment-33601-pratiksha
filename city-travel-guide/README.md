@@ -1,117 +1,65 @@
-# City Travel Guide
+# Pune City Travel Guide
 
-## 1. Project Overview
+## Project Overview
 
-City Travel Guide is a travel documentation project that provides information about interesting destinations, historical places, tourist attractions, and travel tips.
+The Pune City Travel Guide is a Markdown-based website showcasing five popular tourist destinations in Pune, Maharashtra, India.
 
-The project organizes information about five places in separate Markdown files.
+The project provides information about historical monuments, cultural landmarks, and popular attractions.
 
-## 2. Project Objectives
+## Destinations
 
-- Document interesting tourist destinations.
-- Provide information about places and their locations.
-- Organize destination details using Markdown.
-- Practice Git and GitHub version control.
-- Demonstrate branching, merging, and conflict resolution.
-- Publish project documentation online.
+1. Shaniwar Wada
+2. Aga Khan Palace
+3. Sinhagad Fort
+4. Dagdusheth Halwai Ganpati Temple
+5. Pataleshwar Caves
 
-## 3. Technologies Used
+## Features
+
+- Individual destination information pages.
+- Markdown-based website.
+- Navigation between destination pages.
+- Simple and readable documentation.
+- GitHub Pages deployment configuration.
+
+## Technologies Used
 
 - Git
 - GitHub
 - Markdown
-- Visual Studio Code
+- GitHub Actions
+- GitHub Pages
 
-## 4. Project Structure
+## Repository Structure
 
 ```text
 city-travel-guide/
-│
 ├── README.md
 ├── index.md
-├── conflict-demo.txt
-│
-└── places/
-    ├── aga-khan-palace.md
-    ├── dagdusheth-temple.md
-    ├── pataleshwar-cave.md
+└── destinations/
     ├── shaniwar-wada.md
-    └── sinhagad-fort.md
+    ├── aga-khan-palace.md
+    ├── sinhagad-fort.md
+    ├── dagdusheth-temple.md
+    └── pataleshwar-caves.md
 ```
 
-## 5. Setup Instructions
+## How to View
 
-### Prerequisites
+Open `index.md` to explore the travel guide and navigate to individual destination pages.
 
-- Git installed on the computer.
-- GitHub account.
-- Visual Studio Code or another text editor.
+## Screenshots
 
-### Clone the Repository
+Screenshots of the project can be added here when available.
 
-```bash
-git clone https://github.com/exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha.git
-```
+## Learning Outcomes
 
-### Navigate to the Project
+- Practised Git branching and merging.
+- Created and merged pull requests.
+- Demonstrated merge conflict resolution.
+- Created Markdown documentation.
+- Configured GitHub Actions deployment.
 
-```bash
-cd spring-boot-microser-assignment-33601-pratiksha/city-travel-guide
-```
+## Conclusion
 
-### Check Project Files
-
-```bash
-dir
-```
-
-### Check Git Status
-
-```bash
-git status
-```
-
-## 6. Git and GitHub Workflow
-
-The project demonstrates the following version control activities:
-
-1. Repository setup.
-2. Branch creation.
-3. Adding and modifying files.
-4. Committing changes.
-5. Pushing feature branches.
-6. Creating pull requests.
-7. Reviewing and merging pull requests.
-8. Demonstrating merge conflicts.
-9. Resolving conflicts and preserving changes from both branches.
-
-## 7. Merge Conflict Resolution
-
-A merge conflict was demonstrated by modifying the same file in two different branches.
-
-The conflicting changes were reviewed and resolved by combining the contributions from both branches.
-
-The resolved changes were committed and pushed to the repository.
-
-## 8. Lessons Learned
-
-- Understanding Git repositories.
-- Creating and managing branches.
-- Committing and pushing changes.
-- Working with GitHub pull requests.
-- Understanding merge conflicts.
-- Resolving conflicts manually.
-- Maintaining project documentation.
-- Publishing a project using GitHub Pages.
-
-## 9. Live Deployment
-
-The project is published using GitHub Pages.
-
-**Live Website:** Add the verified deployment URL after successful deployment.
-
-## 10. Version Information
-
-The project release is maintained through Git tags and GitHub Releases.
-
-**Version:** v1.0.0
+This project demonstrates practical Git and GitHub collaboration skills while creating a travel guide for popular destinations in Pune.
