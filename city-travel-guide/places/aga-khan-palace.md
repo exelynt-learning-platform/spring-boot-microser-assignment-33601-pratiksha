@@ -1,46 +1,33 @@
-
-# Aga Khan Palace – Pune
+# Aga Khan Palace
 
 ## Overview
 
-Aga Khan Palace is an important historical monument in Pune, Maharashtra. It was built in 1892 by Sultan Muhammed Shah Aga Khan III.
-
-The palace is closely associated with India's freedom movement. Mahatma Gandhi, Kasturba Gandhi, and other freedom movement leaders were detained here during the Quit India Movement.
+Aga Khan Palace is a historical monument in Pune,
+built in 1892. It is associated with India's
+freedom movement and Mahatma Gandhi.
 
 ## Location
 
-- **City:** Pune
-- **State:** Maharashtra
-- **Country:** India
-- **Area:** Kalyani Nagar
+Nagar Road, Pune, Maharashtra.
 
-## Things to Explore
+## Attractions
 
-- Beautiful palace architecture.
-- Historical photographs and exhibits.
-- Memorial dedicated to Kasturba Gandhi.
-- Peaceful gardens surrounding the palace.
-- Displays related to Mahatma Gandhi and India's independence movement.
+- Historic architecture
+- Beautiful gardens
+- Gandhi memorial
+- Historical exhibits
+- Cultural heritage
 
 ## Best Time to Visit
 
-October to February is generally a comfortable time to visit.
+Morning hours are suitable for exploring the
+palace and surrounding gardens.
 
-Morning hours are a good option for exploring the palace and gardens.
+## Visitor Information
 
-## Travel Tips
-
-- Check current entry fees and opening hours.
-- Allow enough time to explore the museum.
-- Maintain silence and respect the memorial.
-- Carry a camera if photography is permitted.
+Check current entry fees and visiting hours.
 
 ## Why Visit?
 
-Aga Khan Palace is a meaningful destination for history enthusiasts and visitors interested in India's independence movement.
-
-## Official Information
-
-Maharashtra Tourism:
-
-https://maharashtratourism.gov.in/
+The palace provides an opportunity to learn
+about India's independence movement.
