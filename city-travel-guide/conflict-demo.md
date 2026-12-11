@@ -2,4 +2,4 @@
 
 ## Contributor Message
 
-Contributor A: Pune is a beautiful city with rich history.
+Contributor B: Pune is a wonderful destination for tourists.
