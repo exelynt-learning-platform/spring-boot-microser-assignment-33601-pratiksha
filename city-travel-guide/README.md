@@ -261,16 +261,8 @@ Through this assignment, I learned:
 
 ## Release
 
-The project release is identified by the Git tag `v1.0.0`.
-
-The `v1.0.0` tag will be created on the final merged commit after the pull request is merged into the required base branch.
-
-The release includes:
-- Pune City Travel Guide landing page
-- Six tourist attraction pages
-- Project documentation
-- GitHub Actions deployment workflow
-- Jekyll layout and stylesheet
+The project is prepared for release as `v1.0.0`.
+The release tag will be created on the final merged commit.
 
 ## 11. Author
 
