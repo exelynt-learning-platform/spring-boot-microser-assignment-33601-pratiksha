@@ -1,100 +1,146 @@
 # Pune City Travel Guide
 
-A collaborative Markdown-based travel guide showcasing five popular tourist attractions in Pune, Maharashtra, India.
+A collaborative Markdown-based travel guide showcasing popular tourist attractions in Pune, Maharashtra, India.
 
 ## 1. Project Overview
 
-The Pune City Travel Guide helps visitors explore historical landmarks, religious destinations, gardens, and scenic locations.
+The Pune City Travel Guide is a collaborative project created to help visitors explore popular tourist destinations in Pune.
 
-### Attractions
+It covers historical monuments, religious places, gardens, caves, and scenic locations. Each destination has a separate Markdown file containing information for visitors.
+
+### Tourist Attractions
 
 1. Shaniwar Wada
 2. Aga Khan Palace
 3. Sinhagad Fort
 4. Dagdusheth Halwai Ganpati Temple
 5. Saras Baug
+6. Pataleshwar Cave Temple
 
 ## 2. Technologies Used
 
 - Markdown
 - Git
 - GitHub
+- GitHub Branches
 - GitHub Pull Requests
 - GitHub Pages
 - Jekyll
 - GitHub Actions
+- YAML
 
 ## 3. Project Structure
 
+The project is maintained inside the `city-travel-guide` directory of the assignment repository.
+
 ```text
-city-travel-guide/
+spring-boot-microser-assignment-33601-pratiksha/
+│
 ├── .github/
 │   └── workflows/
 │       └── pages.yml
-├── assets/
-│   └── screenshots/
-├── places/
-│   ├── shaniwar-wada.md
-│   ├── aga-khan-palace.md
-│   ├── sinhagad-fort.md
-│   ├── dagdusheth-temple.md
-│   └── saras-baug.md
-├── .gitignore
-├── Gemfile
-├── README.md
-├── _config.yml
-├── index.md
-└── conflict-demo.md
+│
+└── city-travel-guide/
+    ├── .gitignore
+    ├── Gemfile
+    ├── _config.yml
+    ├── README.md
+    ├── index.md
+    ├── conflict-demo.md
+    │
+    ├── assets/
+    │   └── screenshots/
+    │
+    └── places/
+        ├── aga-khan-palace.md
+        ├── dagdusheth-temple.md
+        ├── pataleshwar-cave.md
+        ├── saras-baug.md
+        ├── shaniwar-wada.md
+        └── sinhagad-fort.md
 ```
+
+### Important Files
+
+- `index.md` – Main landing page of the travel guide.
+- `README.md` – Project documentation and setup instructions.
+- `_config.yml` – Jekyll configuration.
+- `Gemfile` – Ruby dependencies required for the Jekyll project.
+- `.gitignore` – Specifies files and folders that Git should ignore.
+- `pages.yml` – GitHub Actions workflow for building and deploying the website.
+- `conflict-demo.md` – Documents the Git merge conflict demonstration.
+- `places/` – Contains individual tourist attraction guides.
 
 ## 4. Setup Instructions
 
 ### Prerequisites
 
+Install or configure the following:
+
 - Git
 - GitHub account
-- Windows PowerShell or terminal
+- Ruby
+- Bundler
+- Jekyll
 - Visual Studio Code or another Markdown editor
 
-### Clone Repository
+### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha.git
+git clone git@github.com:exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha.git
 ```
 
-### Navigate to Repository
+### Step 2: Navigate to the Repository
 
 ```bash
 cd spring-boot-microser-assignment-33601-pratiksha
 ```
 
-### Switch to Project Branch
+### Step 3: Switch to the Development Branch
 
 ```bash
 git checkout feature/punecity-travel-guide-development
 ```
 
-### Open Project
+### Step 4: Navigate to the Travel Guide
 
 ```bash
-code .
+cd city-travel-guide
 ```
 
-Open the `city-travel-guide` folder and explore the Markdown files.
+### Step 5: Install Dependencies
 
-## 5. Git Collaboration Workflow
+```bash
+bundle install
+```
+
+### Step 6: Run the Website Locally
+
+```bash
+bundle exec jekyll serve
+```
+
+Open the following URL in your browser:
+
+```text
+http://localhost:4000
+```
+
+## 5. Git and GitHub Collaboration Workflow
 
 The project follows a feature branch and pull request workflow.
 
-### Main Branch
+### Base Branch
 
 `git-github-for-developers-week1-3054`
 
 ### Development Branch
 
-`feature/pune-travel-guide-development`
+`feature/punecity-travel-guide-development`
 
-### Attraction Branches
+### Feature Branches
+
+The following branches were created to develop individual tourist attraction pages:
 
 - `feature/add-shaniwar-wada`
 - `feature/add-aga-khan-palace`
@@ -102,56 +148,110 @@ The project follows a feature branch and pull request workflow.
 - `feature/add-dagdusheth-temple`
 - `feature/add-saras-baug`
 
-Every attraction was added through an independent feature branch and pull request.
+Additional branches were used for documentation, Git ignore configuration, and collaboration activities.
 
 ### Contribution Process
 
-1. Create a feature branch.
-2. Add or update Markdown content.
-3. Commit the changes.
-4. Push the branch to GitHub.
-5. Open a pull request.
-6. Review and merge the pull request.
+1. Create a separate feature branch from the development branch.
+2. Add or update the required Markdown file.
+3. Review the changes.
+4. Commit the changes with a meaningful message.
+5. Push the feature branch to GitHub.
+6. Create a Pull Request.
+7. Review and merge the Pull Request.
+
+Each tourist attraction was developed independently to demonstrate collaborative Git workflows.
 
 ## 6. Merge Conflict Demonstration
 
-A merge conflict was deliberately created in `conflict-demo.md`.
+A merge conflict demonstration was included as part of this assignment.
 
-Two contributors modified the same section with different messages.
+### Objective
 
-### Resolution
+To understand how Git handles conflicting changes when two contributors modify the same section of a file.
 
-The conflict was resolved manually by preserving both contributors' messages.
+### Contributors
 
-This exercise demonstrated how Git identifies conflicting changes and how developers resolve them before merging.
+**Contributor A:**
 
-## 7. Screenshots
+"Pune is famous for its historical forts and monuments."
 
-### Home Page
+**Contributor B:**
 
-![Pune City Travel Guide Home Page](assets/screenshots/home-page.png)
+"Pune is a wonderful destination for tourists."
 
-### Tourist Attractions
+### Conflict Resolution
 
-![Pune Tourist Attractions](assets/screenshots/places-page.png)
+Both contributors modified the same section in separate branches.
 
-## 8. Deployment
+When their changes were merged, Git identified conflicting changes that required manual resolution.
 
-The project uses GitHub Pages with Jekyll and GitHub Actions.
+The final resolved content preserves both contributions:
 
-**Live Website:** Add the actual published GitHub Pages URL after deployment.
+- Pune is famous for its historical forts and monuments.
+- Pune is a wonderful destination for tourists.
 
-## 9. What I Learned
+The demonstration is documented in `conflict-demo.md`.
 
-- Creating and managing Git branches.
-- Developing features independently.
-- Collaborating using GitHub pull requests.
-- Creating and resolving merge conflicts.
-- Maintaining repositories using `.gitignore`.
-- Writing organized Markdown documentation.
-- Configuring GitHub Pages.
-- Automating deployment with GitHub Actions.
-- Managing project versions using Git tags and GitHub Releases.
+### What I Learned
+
+- Why merge conflicts occur.
+- How to identify conflicting changes.
+- How to resolve conflicts manually.
+- How to commit resolved changes.
+
+## 7. Git Ignore Configuration
+
+A `.gitignore` file was included to prevent unnecessary files from being tracked by Git.
+
+It helps keep the repository clean by excluding temporary files, editor-specific configuration, and generated build files.
+
+## 8. GitHub Pages Deployment
+
+The project is configured to use GitHub Pages with Jekyll and GitHub Actions.
+
+### Deployment Workflow
+
+The workflow is maintained at:
+
+`.github/workflows/pages.yml`
+
+It performs the following operations:
+
+1. Checks out the repository.
+2. Configures GitHub Pages.
+3. Builds the Jekyll website using the `city-travel-guide` directory.
+4. Uploads the generated website artifact.
+5. Deploys the website to GitHub Pages.
+
+### Deployment Trigger
+
+The workflow is configured to run when changes are pushed to the required base branch:
+
+`git-github-for-developers-week1-3054`
+
+It can also be started manually using GitHub Actions, subject to repository permissions and Pages configuration.
+
+### Live Website
+
+The live website URL will be added after successful GitHub Pages deployment.
+
+## 9. Learning Outcomes
+
+Through this assignment, I learned:
+
+- How to initialize and manage Git repositories.
+- How to create and manage feature branches.
+- How to work with remote repositories.
+- How to collaborate using GitHub Pull Requests.
+- How to develop project features independently.
+- How to identify and resolve merge conflicts.
+- How to maintain repositories using `.gitignore`.
+- How to organize project documentation using Markdown.
+- How to configure Jekyll for static website generation.
+- How to configure GitHub Pages.
+- How to automate website deployment using GitHub Actions.
+- How to manage project versions using Git tags and GitHub Releases.
 
 ## 10. Final Release
 
@@ -159,8 +259,22 @@ The project uses GitHub Pages with Jekyll and GitHub Actions.
 
 **Release Name:** Pune City Travel Guide – Initial Release
 
-This release includes five tourist attraction pages, project documentation, merge conflict resolution, and GitHub Pages deployment.
+### Release Contents
+
+- Six individual tourist attraction guides.
+- Main travel guide landing page.
+- Project documentation.
+- Git collaboration and feature branch workflow.
+- Merge conflict demonstration.
+- Git ignore configuration.
+- GitHub Pages deployment configuration.
+
+The release will be published after the final changes are merged and deployment is verified.
 
 ## 11. Author
 
 Created as part of the Git and GitHub for Developers learning assignment.
+
+**Project:** Pune City Travel Guide
+
+**Repository:** `spring-boot-microser-assignment-33601-pratiksha`
