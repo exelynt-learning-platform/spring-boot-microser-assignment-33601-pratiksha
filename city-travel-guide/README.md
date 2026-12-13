@@ -15,7 +15,6 @@ It covers historical monuments, religious places, gardens, caves, and scenic loc
 3. Sinhagad Fort
 4. Dagdusheth Halwai Ganpati Temple
 5. Saras Baug
-6. Pataleshwar Cave Temple
 
 ## 2. Technologies Used
 
@@ -54,7 +53,6 @@ spring-boot-microser-assignment-33601-pratiksha/
     └── places/
         ├── aga-khan-palace.md
         ├── dagdusheth-temple.md
-        ├── pataleshwar-cave.md
         ├── saras-baug.md
         ├── shaniwar-wada.md
         └── sinhagad-fort.md
