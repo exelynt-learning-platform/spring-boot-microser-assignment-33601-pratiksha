@@ -1,4 +1,5 @@
-name: Deploy City Travel Guide
+
+name: Deploy Pune City Travel Guide
 
 on:
   push:
@@ -6,7 +7,7 @@ on:
       - git-github-for-developers-week1-3054
     paths:
       - 'city-travel-guide/**'
-
+      - '.github/workflows/pages.yml'
   workflow_dispatch:
 
 permissions:
@@ -26,17 +27,19 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Pages
+      - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
       - name: Build Jekyll website
         uses: actions/jekyll-build-pages@v1
         with:
-          source: ./city-travel-guide
+          source: city-travel-guide/
           destination: ./_site
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./_site
 
   deploy:
     environment:
@@ -47,6 +50,6 @@ jobs:
     needs: build
 
     steps:
-      - name: Deploy to GitHub Pages
+      - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4
