@@ -232,9 +232,13 @@ The workflow is configured to run when changes are pushed to the required base b
 
 It can also be started manually using GitHub Actions, subject to repository permissions and Pages configuration.
 
-### Live Website
+## Live Website
 
-The live website URL will be added after successful GitHub Pages deployment.
+The project is intended to be published using GitHub Pages.
+
+Website URL: To be updated after successful deployment.
+
+Deployment status: Pending GitHub Pages enablement and publication.
 
 ## 9. Learning Outcomes
 

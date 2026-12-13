@@ -49,7 +49,7 @@ Enjoy a peaceful garden and recreational destination.
 
 ### 6. Pataleshwar Lake
 
-Explore ancient caves.
+Explore the ancient rock-cut cave temple dedicated to Lord Shiva.
 
 - [Pataleshwar Cave Temple](places/pataleshwar-cave.md)
 
