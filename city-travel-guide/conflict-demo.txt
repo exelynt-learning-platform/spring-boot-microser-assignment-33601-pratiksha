@@ -1,21 +1,33 @@
 GIT MERGE CONFLICT DEMONSTRATION
 
-This file demonstrates a merge conflict between two contributors.
+Purpose:
+This document records a merge conflict exercise completed
+using two contributor branches.
 
-<<<<<<< CONTRIBUTOR A
-Contributor A:
-This contributor added information about Pune's historical
-attractions and cultural heritage.
-=======
-Contributor B:
-This contributor added information about Pune's tourist
-destinations, local food, and travel recommendations.
->>>>>>> CONTRIBUTOR B
+CONTRIBUTOR A - ORIGINAL CONTRIBUTION
 
-FINAL MERGED CONTENT:
+Added information about Pune's historical attractions,
+heritage buildings, and cultural destinations.
 
-Both contributors' contributions are preserved.
-The final project combines historical information,
-tourist attractions, cultural heritage, and travel recommendations.
+CONTRIBUTOR B - SECOND CONTRIBUTION
 
-This file documents the conflict scenario for assignment review.
+Added information about Pune's tourist destinations,
+local food, travel recommendations, and visitor information.
+
+CONFLICT RESOLUTION
+
+During merging, both contributors modified the same section.
+Git identified conflicting changes that required manual resolution.
+
+FINAL RESOLVED CONTENT
+
+The final version combines both contributions:
+
+1. Pune historical attractions and heritage information.
+2. Tourist destinations and travel recommendations.
+3. Local food and visitor information.
+
+RESOLUTION STATUS: RESOLVED
+
+Both contributors' changes have been preserved.
+No unresolved Git conflict markers remain in this file.

@@ -6,7 +6,7 @@ A collaborative Markdown-based travel guide showcasing popular tourist attractio
 
 The Pune City Travel Guide is a collaborative project created to help visitors explore popular tourist destinations in Pune.
 
-It covers historical monuments, religious places, gardens, caves, and scenic locations. Each destination has a separate Markdown file containing information for visitors.
+It covers historical monuments, religious places, gardens, and scenic locations. Each destination has a separate Markdown file containing information for visitors.
 
 ### Tourist Attractions
 
@@ -85,7 +85,7 @@ Install or configure the following:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone git@github.com:exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha.git
+git clone https://github.com/exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha.git
 ```
 
 ### Step 2: Navigate to the Repository
@@ -265,7 +265,7 @@ Through this assignment, I learned:
 
 The Pune City Travel Guide `v1.0.0` release has been published on GitHub.
 
-The release includes the landing page, six tourist attraction pages,
+The release includes the landing page, five tourist attraction pages,
 project documentation, Jekyll layout, stylesheet, and Git collaboration
 demonstration.
 
