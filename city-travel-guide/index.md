@@ -47,6 +47,12 @@ Enjoy a peaceful garden and recreational destination.
 
 [Explore Saras Baug](places/saras-baug.html)
 
+### 6. Pataleshwar Lake
+
+Explore ancient caves.
+
+- [Pataleshwar Cave Temple](places/pataleshwar-cave.md)
+
 ## Project Information
 
 This travel guide is developed using Markdown,
