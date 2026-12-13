@@ -1,1 +1,21 @@
-Pune is a beautiful city known for its historical and cultural attractions.
+GIT MERGE CONFLICT DEMONSTRATION
+
+This file demonstrates a merge conflict between two contributors.
+
+<<<<<<< CONTRIBUTOR A
+Contributor A:
+This contributor added information about Pune's historical
+attractions and cultural heritage.
+=======
+Contributor B:
+This contributor added information about Pune's tourist
+destinations, local food, and travel recommendations.
+>>>>>>> CONTRIBUTOR B
+
+FINAL MERGED CONTENT:
+
+Both contributors' contributions are preserved.
+The final project combines historical information,
+tourist attractions, cultural heritage, and travel recommendations.
+
+This file documents the conflict scenario for assignment review.
