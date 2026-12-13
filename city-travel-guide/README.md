@@ -261,8 +261,13 @@ Through this assignment, I learned:
 
 ## Release
 
-The project is prepared for release as `v1.0.0`.
-The release tag will be created on the final merged commit.
+The Pune City Travel Guide `v1.0.0` release has been published on GitHub.
+
+The release includes the landing page, six tourist attraction pages,
+project documentation, Jekyll layout, stylesheet, and Git collaboration
+demonstration.
+
+GitHub Release: https://github.com/exelynt-learning-platform/spring-boot-microser-assignment-33601-pratiksha/releases/tag/v1.0.0
 
 ## 11. Author
 
