@@ -1,0 +1,18 @@
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    line-height: 1.6;
+    color: #333;
+}
+
+a {
+    color: #075985;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}

@@ -259,17 +259,18 @@ Through this assignment, I learned:
 
 **Release Name:** Pune City Travel Guide – Initial Release
 
-### Release Contents
+## Release
 
-- Six individual tourist attraction guides.
-- Main travel guide landing page.
-- Project documentation.
-- Git collaboration and feature branch workflow.
-- Merge conflict demonstration.
-- Git ignore configuration.
-- GitHub Pages deployment configuration.
+The project release is identified by the Git tag `v1.0.0`.
 
-The release will be published after the final changes are merged and deployment is verified.
+The `v1.0.0` tag will be created on the final merged commit after the pull request is merged into the required base branch.
+
+The release includes:
+- Pune City Travel Guide landing page
+- Six tourist attraction pages
+- Project documentation
+- GitHub Actions deployment workflow
+- Jekyll layout and stylesheet
 
 ## 11. Author
 
