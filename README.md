@@ -1,29 +1,40 @@
 # Pune City Travel Guide
 
-A collaborative Markdown-based travel guide featuring five popular tourist destinations in Pune, Maharashtra, India.
+This project is part of the Git and GitHub learning assignments.
 
-## 1. Project Overview
+The **Pune City Travel Guide** is a Markdown-based guide featuring popular tourist attractions in Pune, Maharashtra.
 
-The Pune City Travel Guide provides information about historical monuments, cultural landmarks, and tourist attractions in Pune.
+## Project
 
-This project demonstrates Git and GitHub collaboration through feature branches, pull requests, merge conflict resolution, documentation, and automated deployment using GitHub Actions.
+The complete project documentation, setup instructions, and attraction guides are available here:
 
-## 2. Project Structure
+[Open the Pune City Travel Guide](city-travel-guide/README.md)
+
+## Technologies
+
+- Git and GitHub
+- Markdown
+- Git branches and pull requests
+- GitHub Actions
+- GitHub Pages
+- Jekyll
+
+## Repository Structure
 
 ```text
-city-travel-guide-repo/
-│
+.
 ├── .github/
 │   └── workflows/
 │       └── pages.yml
-│
-├── city-travel-guide/
-│   ├── README.md
-│   ├── index.md
-│   └── destinations/
-│
-├── conflict-demo.txt
-└── README.md
+└── city-travel-guide/
+    ├── README.md
+    ├── index.md
+    ├── places/
+    ├── assets/
+    ├── Gemfile
+    └── _config.yml
+```
+
 ```
 
 ## 3. Places to Visit
