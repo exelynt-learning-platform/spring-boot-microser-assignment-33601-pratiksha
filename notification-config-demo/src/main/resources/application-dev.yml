@@ -1,0 +1,18 @@
+
+server:
+  port: 8080
+
+app:
+  providers:
+    sms:
+      provider: dev-sms-provider
+      base-url: https://dev-sms.example.com
+      api-key: dev-sms-key
+
+    email:
+      provider: dev-email-provider
+      host: localhost
+      port: 1025
+      username: dev-user
+      password: dev-password
+      from: dev@example.com

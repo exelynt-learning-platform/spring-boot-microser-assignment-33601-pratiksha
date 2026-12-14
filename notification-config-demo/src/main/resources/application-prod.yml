@@ -1,0 +1,18 @@
+
+server:
+  port: 8081
+
+app:
+  providers:
+    sms:
+      provider: production-sms-provider
+      base-url: https://sms.example.com
+      api-key: ${SMS_API_KEY}
+
+    email:
+      provider: production-email-provider
+      host: ${EMAIL_HOST}
+      port: ${EMAIL_PORT:587}
+      username: ${EMAIL_USERNAME}
+      password: ${EMAIL_PASSWORD}
+      from: ${EMAIL_FROM}

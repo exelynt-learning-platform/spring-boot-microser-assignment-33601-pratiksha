@@ -1,0 +1,14 @@
+
+spring:
+  application:
+    name: notification-config-demo
+
+  profiles:
+    default: dev
+
+  threads:
+    virtual:
+      enabled: true
+
+  main:
+    keep-alive: true
